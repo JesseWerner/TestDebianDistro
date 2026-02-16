@@ -1,0 +1,7 @@
+{
+  "base": "debian",
+  "packages": ["vim", "curl", "htop", "git", "net-tools", "openssh-server"],
+  "hostname": "my-debian",
+  "locale": "en_US.UTF-8",
+  "timezone": "America/New_York"
+}
